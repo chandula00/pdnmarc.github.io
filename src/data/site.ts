@@ -53,7 +53,7 @@ export const projectPublicationTabs: Record<string, string[]> = {
     gait_and_posture: ["Wearable"], // one "Wearable" tab covers both wearable projects
     biomechanics: ["Wearable"],
     lung_sound_analysis: ["Lung Project"],
-    gene_expression_imputation: ["Genetics"],
+    computational_biology: ["Genetics"],
 };
 
 // Display names for sheet tabs that the spreadsheet export alters (e.g. "/" is dropped from "HSI/CD").
